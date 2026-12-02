@@ -1,3 +1,4 @@
+import DayQuote from './components/DayQuote'
 import PageTimer from './components/PageTimer'
 import './App.css'
 import Clock from './components/Clock'
@@ -11,6 +12,7 @@ function App() {
       <Clock />
       <PageTimer/>
       <WelcomeMessage/>
+      <DayQuote/>
     </>
   )
 }
