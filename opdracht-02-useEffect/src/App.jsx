@@ -1,6 +1,8 @@
+import WelcomeMessage from './components/WelcomeMessage'
 import PageTimer from './components/PageTimer'
 import './App.css'
 import Clock from './components/Clock'
+import WelcomeMessage from './components/WelcomeMessage'
 
 function App() {
 
@@ -9,6 +11,7 @@ function App() {
       <h1>Opdracht 2 - UseEffect</h1>
       <Clock />
       <PageTimer/>
+      <WelcomeMessage/>
     </>
   )
 }
