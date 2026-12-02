@@ -1,6 +1,5 @@
 const Movie = ({title, author}) => {
     return ( 
-
       <section>
         <h1>{title}</h1>
         <h2>{author}</h2>
@@ -9,5 +8,3 @@ const Movie = ({title, author}) => {
 };
  
 export default Movie;
-
-

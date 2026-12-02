@@ -1,25 +1,27 @@
-import { useState } from 'react';
-import Movie from './components/Movie';
+import { useEffect, useState } from 'react'
 import './App.css';
-import Navbar from './components/Navbar';
+import MovieList from './components/MovieList';
+import ProductList from './components/ProductList';
 
 function App() {
-  const [number, setNumber] = useState(10)
-  const [book, setBooks] = useState([
-    {title: 'book1', author: 'book2' },
-    {title: 'book2', author: 'book3' },
-    {title: 'book3', author: 'book4' },
-    {title: 'book4', author: 'book5' },
-  ]);
+
+      const [count, setCount] = useState(0)
+      
+
+       useEffect(() => {
+         setCount(count + 1);
+       }, [])
+
 
 
   return (
     <>
+    <h1>Films</h1>
 
-    {book.map(b => (
-      <Movie title={b.title} author={b.author}/>
-    ))}
+    <h2>{count}</h2>
 
+    <MovieList />
+    <ProductList />
     </>
   )
 }

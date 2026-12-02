@@ -2,14 +2,10 @@
 import { useState } from "react";
 import Book from './Book'
 import BookCounter from './BookCounter'
+import data from "../data";
 
 const BookList = () => {
-    const [books, setBooks] = useState([
-    {title: 'book1', author: 'book2' },
-    {title: 'book2', author: 'book3' },
-    {title: 'book3', author: 'book4' },
-    {title: 'book4', author: 'book5' },
-  ]);
+    const [books, setBooks] = useState(data);
     return ( 
         <section>
 {/* zoek in de cheat sheet naar map en dan naar het onderwerp map met objecten
