@@ -1,4 +1,3 @@
-import WelcomeMessage from './components/WelcomeMessage'
 import PageTimer from './components/PageTimer'
 import './App.css'
 import Clock from './components/Clock'
